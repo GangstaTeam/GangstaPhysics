@@ -15,7 +15,7 @@ Real physics for v1.00.2 with Jolt Physics: characters that die or are run over 
 - If you get error that you're using wrong executable you can try [download v1.00.2 executable](https://mega.nz/file/3CRi2B5A#jL8v6fhbSQrnctYppNIXzozoV9yFVOTsUUssJWODb5g), if that causes game to crash you should download the (Full RIP patched to v1.00.2) from abandonware.
 
 ## Settings
-`plugins\GangstaPhysics\GangstaPhysics.ini` is created on first start: what turns on at startup and the debug keys (Ctrl+F5 to Ctrl+F11) that draw the collision, the joints and the get-up, slow the game down or knock someone over.
+`plugins\GangstaPhysics\GangstaPhysics.ini` is created on first start: `Startup` says what turns on (ragdolls and props by default).
 
 Car dents: `CarDents=0` turns them off, `DentThreshold` is how hard a crash must be and `DentStrength` how deep the dents go. Ctrl+F12 repairs the cars.
 
