@@ -4,7 +4,7 @@
 
 [![LOGO](Files/logo.png)](#)
 
-Real physics for v1.00.2 with Jolt Physics: characters that die or are run over fall as ragdolls with human joint limits, and get back up from where the body lies.
+Real physics for v1.00.2 with Jolt Physics: characters that die or are run over fall as ragdolls with human joint limits, and get back up from where the body lies. Cars dent where they get hit.
 
 ## Installation
 1. Download [Simple ASI Loader (vorbisfile.dll)](https://github.com/sneakyevil/SimpleASILoader/releases/download/vorbisfile/vorbisfile.dll).
@@ -16,6 +16,8 @@ Real physics for v1.00.2 with Jolt Physics: characters that die or are run over 
 
 ## Settings
 `plugins\GangstaPhysics\GangstaPhysics.ini` is created on first start: what turns on at startup and the debug keys (Ctrl+F5 to Ctrl+F11) that draw the collision, the joints and the get-up, slow the game down or knock someone over.
+
+Car dents: `CarDents=0` turns them off, `DentThreshold` is how hard a crash must be and `DentStrength` how deep the dents go. Ctrl+F12 repairs the cars.
 
 If something goes wrong, open an issue with your `plugins\GangstaPhysics\GangstaPhysics.log`.
 
